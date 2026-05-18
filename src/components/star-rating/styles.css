@@ -1,0 +1,10 @@
+.star-rating {
+    .active-star {
+        color: yellow;
+    }
+
+    .star {
+        color: black;
+    }
+
+}

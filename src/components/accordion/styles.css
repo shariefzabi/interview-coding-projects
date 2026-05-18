@@ -1,0 +1,40 @@
+.accordion {
+
+
+    .wrapper {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .accordion {
+        width: 400px;
+        overflow: hidden;
+    }
+
+    .title {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .item {
+        background-color: orange;
+        padding: 10px;
+        margin-top: 10px;
+        color: white
+    }
+
+    .content {
+        padding: 10px;
+        background-color: orange;
+    }
+
+    .multi-selection-button {
+        background-color: black;
+        color: white;
+        padding: 10px;
+        margin-bottom: 10px;
+    }
+}

@@ -1,0 +1,26 @@
+.flex-box {
+    display: inline-flex;
+    justify-content: center;
+    gap: 10px
+}
+
+.tree-view-container {
+    background-color: aqua;
+}
+
+.expand-collapse-button {
+    outline: none;
+    background-color: transparent;
+    border: none;
+    font-size: 32px;
+    padding: 0 22px;
+    display: inline-flex;
+    align-items: flex-start;
+
+}
+
+.top-button {
+    line-height: 1;
+
+    top: 0px
+}
