@@ -1,0 +1,29 @@
+.scroll-indicator {
+    position: fixed;
+    top: 0px;
+    background-color: green;
+    height: 114px;
+    width: 100%;
+
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+}
+
+.scroll-indicator-parent {
+    width: 100%;
+    background: blue;
+    height: 41px;
+}
+
+.scroll-indicator-child {
+    height: 100%;
+    background-color: red;
+    width: 0%
+}
+
+.products {
+    margin-top: 93px;
+}
